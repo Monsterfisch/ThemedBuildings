@@ -1,7 +1,7 @@
 name: themed-buildings-recommended
 display-name: Themed Buildings Recommended
 author: Monsterfish
-version: 1.0.0
+version: 1.0.6
 type: plugin
 game:
 - SHC==1.41
@@ -13,4 +13,4 @@ meta:
 dependencies:
   framework: '>=3.0.7'
   frontend: '>=1.0.17 <2.0.0'
-  themed-buildings: ^1.0.5
+  themed-buildings: ^1.0.6
